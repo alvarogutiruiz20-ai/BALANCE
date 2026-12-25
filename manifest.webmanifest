@@ -1,0 +1,19 @@
+{
+  "name": "Mi Balance",
+  "short_name": "Mi Balance",
+  "description": "Mis ingresos y gastos, guardados solo en este dispositivo.",
+  "lang": "es",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a5cff",
+  "theme_color": "#ffffff",
+  "categories": ["finance"],
+  "icons": [
+    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icono-redondo-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
